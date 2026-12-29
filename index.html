@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="dark light">
+  <title>Privacy Policy — ExamRadar</title>
+  <style>
+    :root {
+      --bg: #0c121d;
+      --surface: #111927;
+      --border: #1e293b;
+      --text: #e2e8f0;
+      --text-muted: #94a3b8;
+      --heading: #f8fafc;
+      --accent: #38bdf8;
+      --code-bg: #1a2436;
+    }
+
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #f8fafc;
+        --surface: #ffffff;
+        --border: #e2e8f0;
+        --text: #334155;
+        --text-muted: #64748b;
+        --heading: #0f172a;
+        --accent: #0284c7;
+        --code-bg: #f1f5f9;
+      }
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      margin: 0;
+      padding: 2rem 1rem 3.5rem;
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 1rem;
+      line-height: 1.65;
+    }
+
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+    }
+
+    header {
+      padding-bottom: 1.5rem;
+      margin-bottom: 2rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 0.2rem 0.6rem;
+      margin-bottom: 0.75rem;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      background-color: var(--surface);
+      color: var(--text-muted);
+      font-size: 0.8125rem;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+
+    h1 {
+      margin: 0 0 0.5rem;
+      color: var(--heading);
+      font-size: clamp(1.65rem, 4vw, 2.125rem);
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      line-height: 1.2;
+    }
+
+    .meta {
+      margin: 0;
+      color: var(--text-muted);
+      font-size: 0.9375rem;
+    }
+
+    main {
+      display: flex;
+      flex-direction: column;
+      gap: 1.25rem;
+    }
+
+    section {
+      padding: 1.25rem 1.375rem;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      background-color: var(--surface);
+    }
+
+    h2 {
+      margin: 0 0 0.6rem;
+      color: var(--heading);
+      font-size: 1.0625rem;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+    }
+
+    p {
+      margin: 0;
+    }
+
+    p + p {
+      margin-top: 0.65rem;
+    }
+
+    code {
+      padding: 0.12rem 0.38rem;
+      border-radius: 5px;
+      background-color: var(--code-bg);
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.875em;
+      word-break: break-word;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover,
+    a:focus-visible {
+      text-decoration: underline;
+    }
+
+    footer {
+      margin-top: 2rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--border);
+      color: var(--text-muted);
+      font-size: 0.875rem;
+      text-align: center;
+    }
+
+    @media (max-width: 480px) {
+      body {
+        padding: 1.25rem 0.75rem 2.5rem;
+      }
+
+      section {
+        padding: 1rem 1.05rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="badge">com.examradartracker.app</div>
+      <h1>ExamRadar Privacy Policy</h1>
+      <p class="meta"><strong>Effective Date:</strong> December 2026</p>
+    </header>
+
+    <main>
+      <section aria-labelledby="overview">
+        <h2 id="overview">1. Overview</h2>
+        <p>
+          ExamRadar is an independent exam-tracking app developed by Fayis Zain
+          (<a href="mailto:fyszyn.dev@gmail.com">fayiszain@gmail.com</a>).
+          It is not affiliated with, endorsed by, or an official portal of any government agency or exam conducting body.
+        </p>
+      </section>
+
+      <section aria-labelledby="local-data">
+        <h2 id="local-data">2. Data Stored Locally on Your Device</h2>
+        <p>
+          User eligibility preferences (education level, stream, and state/category selections) and tracked/applied exam statuses
+          are stored locally on your device using SQLite and <code>SharedPreferences</code>.
+        </p>
+        <p>
+          ExamRadar does not require user accounts or sign-in.
+        </p>
+      </section>
+
+      <section aria-labelledby="network-sync">
+        <h2 id="network-sync">3. Network Sync &amp; Third-Party Services</h2>
+        <p>
+          Exam date and catalog updates are fetched through our Cloudflare Worker proxy (<code>exam-radar-proxy</code>).
+          Requests do not include personal identifiers.
+        </p>
+        <p>
+          If you optionally provide your own Gemini API key inside the app, it is stored locally on your device in encrypted
+          storage (<code>flutter_secure_storage</code>).
+        </p>
+      </section>
+
+      <section aria-labelledby="permissions">
+        <h2 id="permissions">4. Permissions &amp; Calendar Export</h2>
+        <p>
+          Adding an exam deadline to your calendar uses standard Android intents (<code>add_2_calendar</code>) and does not
+          request access to read your existing calendar events.
+        </p>
+      </section>
+
+      <section aria-labelledby="data-deletion">
+        <h2 id="data-deletion">5. Data Deletion</h2>
+        <p>
+          Because data is stored locally on your device, uninstalling the app or clearing app storage removes all saved
+          preferences and tracked exams.
+        </p>
+      </section>
+
+      <section aria-labelledby="childrens-privacy">
+        <h2 id="childrens-privacy">6. Children's Privacy</h2>
+        <p>
+          ExamRadar is intended for users aged 13 and above. We do not knowingly collect personal information from children
+          under 13.
+        </p>
+      </section>
+
+      <section aria-labelledby="contact">
+        <h2 id="contact">7. Contact</h2>
+        <p>
+          If you have any questions or concerns about this Privacy Policy, please contact us at
+          <a href="mailto:fyszyn.dev@gmail.com">fyszyn.dev@gmail.com</a>.
+        </p>
+      </section>
+    </main>
+
+    <footer>
+      ExamRadar &middot; <code>com.examradartracker.app</code>
+    </footer>
+  </div>
+</body>
+</html>
